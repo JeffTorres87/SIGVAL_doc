@@ -1,4 +1,4 @@
-# SIGVAL — Gestión comercial e inventario
+# SIGVAL — Sistema Integral de Gestión de Ventas y Almacen
 
 SIGVAL es una aplicación web de gestión comercial creada para demostrar el diseño de un backend transaccional consistente y una experiencia administrativa completa para ventas, compras, inventario y documentos empresariales.
 
